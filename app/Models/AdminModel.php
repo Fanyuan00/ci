@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use CodeIgniter\Model;
+
+class AdminModel extends Model
+{
+    protected $table = 'tbladmin';
+    protected $primaryKey = 'id';
+    protected $allowedFields = ['email', 'password'];
+    protected $returnType = 'object';
+
+    protected $useTimestamps = true;
+}
+
+?>
